@@ -1,0 +1,7 @@
+/* Layout only. Form controls, buttons, notices and tables use WordPress core styles. */
+.rms-backup-lite .regular-text,
+.rms-backup-lite input[type="file"] { max-width: 100%; box-sizing: border-box; }
+.rms-backup-lite pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.rms-backup-lite .widefat { table-layout: fixed; width: 100%; }
+.rms-backup-lite .widefat th,
+.rms-backup-lite .widefat td { overflow-wrap: anywhere; }
